@@ -1,0 +1,23 @@
+src/app/page.tsx
+  s_39b1d26a3d050e::t_3b79f6f6b490e8 15,22,29,36
+src/components/Row.tsx
+  s_39b1d26a3d050e::t_38f3d5f148a5d2 20
+src/components/Logos.tsx
+  s_39b1d26a3d050e::t_3b79f6f6b490e8 21,23,33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9c49256c58b9b474f191d73e730f2864057279c4",
+  "prompts": {},
+  "sessions": {
+    "s_39b1d26a3d050e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8b0428c6-e6e4-4846-b64f-adaf1d967adc",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Austin Jian <austin.jian07@gmail.com>"
+    }
+  }
+}
