@@ -12,12 +12,12 @@ interface RowProps {
 
 export const Row = ({ title, description, right, href, logo, logoColor, delay = 0 }: RowProps) => (
   <div
-    className="reveal group relative flex items-start gap-2.5 py-1.5 sm:items-center transition-opacity duration-300 ease-out group-hover/list:opacity-35 group-has-[a:focus-visible]/list:opacity-35 hover:!opacity-100 has-[a:focus-visible]:!opacity-100"
+    className="reveal group relative flex items-start gap-2.5 py-1.5 transition-opacity duration-300 ease-out group-hover/list:opacity-35 group-has-[a:focus-visible]/list:opacity-35 hover:!opacity-100 has-[a:focus-visible]:!opacity-100"
     style={{ animationDelay: `${delay}ms` }}
   >
     {logo && (
       <span
-        className="flex h-[1.5em] w-4 shrink-0 items-center justify-center sm:h-4"
+        className="flex h-[1.5em] w-4 shrink-0 items-center justify-center"
         style={{ color: logoColor ?? 'var(--text-primary)' }}
       >
         {logo}
@@ -44,7 +44,7 @@ export const Row = ({ title, description, right, href, logo, logoColor, delay = 
       )}
     </div>
     {right && (
-      <span className="shrink-0 pt-px text-sm text-[var(--text-date)] tabular-nums sm:pt-0">{right}</span>
+      <span className="shrink-0 pt-px text-sm text-[var(--text-date)] tabular-nums">{right}</span>
     )}
   </div>
 );

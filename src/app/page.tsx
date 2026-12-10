@@ -41,13 +41,13 @@ const workItems = [
 const projectItems = [
   {
     title: 'orbis engine',
-    description: "videos into walkable 4d scenes, htn '26 finalist",
+    description: "videos into walkable 4d scenes, hack the north finalist (top prize)",
     right: '2026',
     href: 'https://devpost.com/software/temp-jcyltx',
   },
   {
     title: 'multi-agent sim',
-    description: "20 agents stress test phoebe 24/7",
+    description: "technical blog on how 20 agents stress test phoebe 24/7",
     right: '2026',
     href: 'https://x.com/austinjian_/status/2087977300406976682',
   },
@@ -85,14 +85,14 @@ const bioNow = [
   </>,
 ];
 const bioPast = [
-  ...words('most recently, i spent a summer in nyc working at'),
+  ...words('most recently, i spent a summer in new york city working at'),
   <HoverLink key="phoebe" href="https://www.phoebe.work">phoebe</HoverLink>,
   ...words('and previously at'),
   <>
     <HoverLink href="https://www.untolabs.com">unto labs</HoverLink>.
   </>,
 ];
-const bioOpen = words("i'm open to full-time/intern engineering roles. say hi below :)");
+const bioOpen = words("i'm open to full time/intern engineering roles. say hi below :)");
 
 // Text reveals over ~800ms total, then each row follows.
 const BIO_PHRASES = bioIntro.length + bioNow.length + bioPast.length + bioOpen.length;
