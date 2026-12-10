@@ -41,7 +41,7 @@ const workItems = [
 const projectItems = [
   {
     title: 'orbis engine',
-    description: "videos into walkable 4d scenes, hack the north finalist (top prize)",
+    description: "videos into walkable 4d scenes, hack the north '26 finalist",
     right: '2026',
     href: 'https://devpost.com/software/temp-jcyltx',
   },
