@@ -79,7 +79,7 @@ const bioPast = [
     <HoverLink href="https://www.untolabs.com">unto labs</HoverLink>.
   </>,
 ];
-const bioOpen = words("i'm open to full-time/intern engineering roles. reach out by email or on any of my socials :)");
+const bioOpen = words("i'm open to full-time/intern engineering roles. say hi below :)");
 
 // Text reveals over ~800ms total, then each row follows.
 const BIO_PHRASES = bioIntro.length + bioNow.length + bioPast.length + bioOpen.length;
