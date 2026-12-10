@@ -1,0 +1,40 @@
+src/components/Row.tsx
+  s_39b1d26a3d050e::t_d44c57b2e226ae 26-27,41
+  s_39b1d26a3d050e::t_3fa97116fad7fb 15,47
+  s_39b1d26a3d050e::t_8b76419e8bc0ee 20
+src/components/Logos.tsx
+  s_39b1d26a3d050e::t_7b0c3ee9d6fa64 29-35
+src/app/globals.css
+  s_39b1d26a3d050e::t_c6f5156675334c 75-80,82-99
+  s_39b1d26a3d050e::t_f3f67cf2c4a1fc 157-167
+  s_39b1d26a3d050e::t_7b0c3ee9d6fa64 29,55
+src/components/EmailLink.tsx
+  s_39b1d26a3d050e::t_f5e05eccb74b87 33,37
+  s_39b1d26a3d050e::t_f3f67cf2c4a1fc 11,29
+  s_39b1d26a3d050e::t_2ff1b8ea35687a 48-51,68,75-76,79-80
+  s_39b1d26a3d050e::t_8785018ebf0381 46
+  s_39b1d26a3d050e::t_40eabe1b73a9c1 77,81
+src/app/page.tsx
+  s_39b1d26a3d050e::t_f5e05eccb74b87 50,210-211
+  s_39b1d26a3d050e::t_8731076f701634 62
+  s_39b1d26a3d050e::t_7b0c3ee9d6fa64 8
+  s_39b1d26a3d050e::t_fba4798698f2a8 56
+  s_39b1d26a3d050e::t_0763fd5471e255 32-37,60-61,63-64
+  s_39b1d26a3d050e::t_d03d3a48c9fbdf 38,65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1e56d375787ff179e5aa4af05a9271fb1855253b",
+  "prompts": {},
+  "sessions": {
+    "s_39b1d26a3d050e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8b0428c6-e6e4-4846-b64f-adaf1d967adc",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Austin Jian <austin.jian07@gmail.com>"
+    }
+  }
+}
