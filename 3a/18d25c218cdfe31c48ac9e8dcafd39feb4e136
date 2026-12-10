@@ -1,0 +1,60 @@
+src/app/page.tsx
+  s_39b1d26a3d050e::t_606943f3a7b657 5-6,22,37,42,55-73,78-79,83,88-89,142-145,160,170-171,176,181-182,187,192-196
+  s_39b1d26a3d050e::t_30866bf48a7ab1 4,8,15,29,147,152,197-207
+  s_39b1d26a3d050e::t_307a8364906b35 7,16,23,30,155
+  s_39b1d26a3d050e::t_6c399bd2bdd9e6 49,82
+  s_39b1d26a3d050e::t_1da7232188df91 43,74-77,80-81,84-87,161-163,166,174,185
+  s_39b1d26a3d050e::t_83a39f94849e02 208
+src/app/globals.css
+  s_39b1d26a3d050e::t_307a8364906b35 25-29,31-54,56-76,89-90,108
+  s_39b1d26a3d050e::t_30866bf48a7ab1 10-21
+  s_39b1d26a3d050e::t_51421eaa5869c7 8,24,87-88,93-107,109-120,122-125,127-128,132,136-138,140-146,148,150-152,155-156,160-165,171
+  s_39b1d26a3d050e::t_e34d9510f03cb2 126,129-131,139
+  s_39b1d26a3d050e::t_dde76303a202a5 30,55
+  s_39b1d26a3d050e::t_20fb6e32c55dfa 121,134-135
+src/components/Header.tsx
+  s_39b1d26a3d050e::t_30866bf48a7ab1 3
+src/components/EmailLink.tsx
+  s_39b1d26a3d050e::t_7737f3e35b577c 40,42
+  s_39b1d26a3d050e::t_dde76303a202a5 47
+  s_39b1d26a3d050e::t_e91e8464a8ac2e 48-52,54-71,75-76,78-80
+  s_39b1d26a3d050e::t_e4bef3bc603937 81
+  s_39b1d26a3d050e::t_1ff056d7b93c95 1-6,8,11,13-22,25,27,29-31,38-39,43,46,73,82-86
+  s_39b1d26a3d050e::t_57c7427f29bb9f 7,12,23-24,26,28,32,41,44,53,72
+  s_39b1d26a3d050e::t_20fb6e32c55dfa 9-10,33-37,45,74,77
+src/components/Row.tsx
+  s_39b1d26a3d050e::t_ed70ba7bc8ac4d 4-10,13-14,16-31,33-36,38-41,43-49
+  s_39b1d26a3d050e::t_30866bf48a7ab1 37
+  s_39b1d26a3d050e::t_1da7232188df91 15,32
+src/components/ThemeToggle.tsx
+  s_39b1d26a3d050e::t_6c4792e2d45a52 3-24,27-31,33-40
+src/components/Logos.tsx
+  s_39b1d26a3d050e::t_bfb9beb1a39513 20-22,25
+  s_39b1d26a3d050e::t_fd76908e6b48fd 1-19,23-24,26-28
+src/app/layout.tsx
+  s_39b1d26a3d050e::t_307a8364906b35 1,11-14,71-79
+src/components/Reveal.tsx
+  s_39b1d26a3d050e::t_673c5450358079 1,3-4,15-18,20-24,27-28
+  s_39b1d26a3d050e::t_7737f3e35b577c 5-13,19
+src/components/HoverLink.tsx
+  s_39b1d26a3d050e::t_c8faae75377628 2-7
+src/components/WebringBadge.tsx
+  s_39b1d26a3d050e::t_25530e8e4ebbd8 21,24
+  s_39b1d26a3d050e::t_307a8364906b35 26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3a18d25c218cdfe31c48ac9e8dcafd39feb4e136",
+  "prompts": {},
+  "sessions": {
+    "s_39b1d26a3d050e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8b0428c6-e6e4-4846-b64f-adaf1d967adc",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Austin Jian <austin.jian07@gmail.com>"
+    }
+  }
+}
