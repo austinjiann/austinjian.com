@@ -18,12 +18,12 @@ export const WebringBadge = ({ siteUrl }: Props) => {
         href={hub}
         target="_blank"
         rel="noreferrer"
-        className="opacity-60 transition-opacity duration-300 hover:opacity-80"
+        className="opacity-50 transition-opacity duration-300 hover:opacity-80"
       >
         <img
-          src="https://cs.uwatering.com/icon.black.svg"
+          src="https://cs.uwatering.com/icon.white.svg"
           alt="CS Webring"
-          className="h-auto w-5"
+          className="h-auto w-5 [filter:var(--webring-filter)]"
         />
       </a>
       <a

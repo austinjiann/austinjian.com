@@ -5,22 +5,75 @@
 }
 
 :root {
-  color-scheme: light;
+  color-scheme: dark;
 
-  --background: #ffffff;
-  --foreground: #171717;
-  --text-primary: #171717;
-  --text-secondary: #171717;
-  --text-muted: #737373;
-  --text-faint: #a3a3a3;
-  --text-date: #525252;
-  --surface-hover: #f7f7f8;
-  --border-subtle: #e5e7eb;
+  --background: #141414;
+  --foreground: #8c8c8c;
+  --text-primary: #d4d4d4;
+  --text-secondary: #8c8c8c;
+  --text-muted: #636363;
+  --text-faint: #4d4d4d;
+  --text-date: #565656;
+  --surface-hover: #1b1b1b;
+  --surface-raised: #1a1a1a;
+  --chip: #202020;
+  --chip-hover: #2a2a2a;
+  --border-subtle: #262626;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --link-underline: #171717;
-  --link-underline-muted: #a0a0a0;
-  --link-glow: rgba(23, 23, 23, 0.24);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --logo-vercel: #bdbdbd;
+  --logo-phoebe: #7a66e0;
+  --logo-thru: #d0434a;
+  --webring-filter: none;
+  --card-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+  --selection: #3a3a3a;
+  --selection-text: #ffffff;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --background: #fbfbfa;
+  --foreground: #6e6e6e;
+  --text-primary: #1c1c1c;
+  --text-secondary: #6e6e6e;
+  --text-muted: #9b9b9b;
+  --text-faint: #b4b4b4;
+  --text-date: #a6a6a6;
+  --surface-hover: #f1f1f0;
+  --surface-raised: #ffffff;
+  --chip: #efefee;
+  --chip-hover: #e5e5e4;
+  --border-subtle: #e8e8e7;
+
+  --logo-vercel: #1c1c1c;
+  --logo-phoebe: #5533ee;
+  --logo-thru: #d33c43;
+  --webring-filter: invert(1);
+  --card-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
+  --selection: #e4e4e4;
+  --selection-text: #111111;
+}
+
+/* Theme toggle shows the icon for the mode you'd switch to. */
+.theme-toggle .icon-moon {
+  display: none;
+}
+
+:root[data-theme="light"] .theme-toggle .icon-sun {
+  display: none;
+}
+
+:root[data-theme="light"] .theme-toggle .icon-moon {
+  display: block;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 350ms;
+  animation-timing-function: ease-out;
 }
 
 html,
@@ -29,50 +82,92 @@ body {
   color: var(--foreground);
   font-family: var(--font-manrope), Arial, Helvetica, sans-serif;
   overscroll-behavior: none;
-  transition: background-color 180ms ease, color 180ms ease;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  body {
-    transition: none;
-  }
-}
-
-@media (min-width: 40rem) {
-  .portfolio-row .portfolio-row-detail {
-    margin-top: 0;
-    grid-template-rows: 0fr;
-    opacity: 0;
-  }
-
-  .portfolio-row .portfolio-row-description {
-    transform: translateY(0.25rem);
-  }
-
-  .portfolio-row:hover .portfolio-row-detail,
-  .portfolio-row:has(a:focus-visible) .portfolio-row-detail {
-    margin-top: 0.25rem;
-    grid-template-rows: 1fr;
-    opacity: 1;
-  }
-
-  .portfolio-row:hover .portfolio-row-description,
-  .portfolio-row:has(a:focus-visible) .portfolio-row-description {
-    transform: translateY(0);
-  }
 }
 
 ::selection,
 *::selection {
-  background: #e8e8e8;
-  color: #171717;
+  background: var(--selection);
+  color: var(--selection-text);
+}
+
+/* Inline link: a soft chip that brightens on hover. */
+.chip {
+  color: var(--text-primary);
+  background: var(--chip);
+  border-radius: 4px;
+  padding: 1px 4px;
+  margin: 0 -1px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition: background-color 250ms var(--ease-out), color 250ms var(--ease-out);
+}
+
+.chip:hover,
+.chip:focus-visible {
+  background: var(--chip-hover);
+  color: var(--text-primary);
+}
+
+.social-link {
+  color: var(--text-secondary);
+  transition: color 250ms var(--ease-out);
+}
+
+.social-link:hover,
+.social-link:focus-visible {
+  color: var(--text-primary);
+}
+
+/* Email "new message" card: opens while the trigger is hovered/focused, after a short intent delay. */
+.email-card {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(4px) scale(0.97);
+  transform-origin: bottom left;
+  filter: blur(4px);
+  transition:
+    opacity 200ms var(--ease-out),
+    transform 300ms var(--ease-out),
+    filter 240ms var(--ease-out);
+}
+
+.email-trigger:hover + .sr-only + .email-card,
+.email-trigger:focus-visible + .sr-only + .email-card {
+  opacity: 1;
+  transform: none;
+  filter: none;
+  transition-delay: 120ms;
+}
+
+/* Entrance: words and rows blur into focus, staggered (after tcosta.com). */
+@keyframes reveal {
+  from {
+    opacity: 0;
+    filter: blur(var(--reveal-blur, 10px));
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .reveal {
+    animation: reveal 0.9s ease-out backwards;
+  }
+
+  .reveal-soft {
+    --reveal-blur: 6px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .email-card {
+    transition: opacity 150ms linear;
+    transform: none;
+    filter: none;
+  }
 }
 
 @keyframes readmore-fade-in {
   from {
     opacity: 0;
-  }
-  to {
-    opacity: 1;
+    filter: blur(4px);
   }
 }
