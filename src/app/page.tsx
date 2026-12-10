@@ -5,7 +5,7 @@ import { WebringBadge } from '@/components/WebringBadge';
 import { Reveal, words } from '@/components/Reveal';
 import { EmailLink } from '@/components/EmailLink';
 import { ThemeToggle } from '@/components/ThemeToggle';
-import { PhoebeLogo, ThruLogo, VercelLogo } from '@/components/Logos';
+import { PhoebeLogo, ShopifyLogo, ThruLogo, VercelLogo } from '@/components/Logos';
 
 const workItems = [
   {
@@ -29,6 +29,13 @@ const workItems = [
     logo: <ThruLogo className="size-4" />,
     logoColor: 'var(--logo-thru)',
   },
+  {
+    title: 'shopify',
+    right: '2026',
+    href: 'https://www.shopify.com',
+    logo: <ShopifyLogo className="size-3.5" />,
+    logoColor: 'var(--logo-shopify)',
+  },
 ];
 
 const projectItems = [
@@ -40,15 +47,21 @@ const projectItems = [
   },
   {
     title: 'multi-agent sim',
-    description: "20 agents simulating users to stress test phoebe",
+    description: "20 agents stress test phoebe 24/7",
     right: '2026',
     href: 'https://x.com/austinjian_/status/2087977300406976682',
   },
   {
     title: 'flowboard',
-    description: 'turn drawings into videos, 250k+ views, 150+ stars',
+    description: 'turn drawings into videos on a canvas, 250k+ views, 150+ stars',
     right: '2025',
     href: 'https://github.com/austinjiann/FlowBoard',
+  },
+  {
+    title: 'playcreate',
+    description: 'first venture, 5 fig revenue but only from yt and not the product 💀',
+    right: '2025',
+    href: 'https://www.youtube.com/@playcreate-yt',
   },
 ];
 
@@ -194,7 +207,8 @@ export default function Home() {
           style={{ animationDelay: `${rowDelay(rowCount)}ms` }}
         >
           <h2 className="text-sm text-[var(--text-faint)]">elsewhere</h2>
-          <div className="mt-2.5 flex items-center justify-between">
+          {/* relative: on phones the email card anchors to this row so it stays on screen. */}
+          <div className="relative mt-2.5 flex items-center justify-between">
             <nav className="flex items-center gap-5">
               {socials.map((s) => (
                 <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer" className="social-link">
