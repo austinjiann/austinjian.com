@@ -17,7 +17,7 @@ export const Row = ({ title, description, right, href, logo, logoColor, delay = 
   >
     {logo && (
       <span
-        className="flex h-[1.5em] w-4 shrink-0 items-center justify-center"
+        className="flex h-[1.5em] w-4 shrink-0 translate-y-px items-center justify-center"
         style={{ color: logoColor ?? 'var(--text-primary)' }}
       >
         {logo}
