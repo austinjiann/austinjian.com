@@ -1,0 +1,31 @@
+src/app/llms.txt/route.ts
+  s_39b1d26a3d050e::t_e4cefa0f85103c 15-21
+  s_39b1d26a3d050e::t_3f079af5d6706e 1-14,22-42,44-51
+  s_39b1d26a3d050e::t_960d604c374295 43
+src/content.ts
+  s_39b1d26a3d050e::t_c29082e602cbea 1-47
+src/components/EmailLink.tsx
+  s_39b1d26a3d050e::t_921f50079bdcdd 4
+src/app/not-found.tsx
+  s_39b1d26a3d050e::t_d44f46b9b36088 1-34
+src/app/page.tsx
+  s_39b1d26a3d050e::t_8914b419bc374c 8,12
+  s_39b1d26a3d050e::t_921f50079bdcdd 10,58
+  s_39b1d26a3d050e::t_b05ece66c1318f 13-17,19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "85c797b9b20bef2c61355c7423c123d106b0d2b3",
+  "prompts": {},
+  "sessions": {
+    "s_39b1d26a3d050e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8b0428c6-e6e4-4846-b64f-adaf1d967adc",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Austin Jian <austin.jian07@gmail.com>"
+    }
+  }
+}
