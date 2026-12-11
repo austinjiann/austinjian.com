@@ -5,71 +5,18 @@ import { WebringBadge } from '@/components/WebringBadge';
 import { Reveal, words } from '@/components/Reveal';
 import { EmailLink } from '@/components/EmailLink';
 import { ThemeToggle } from '@/components/ThemeToggle';
+import type { ReactNode } from 'react';
 import { PhoebeLogo, ShopifyLogo, ThruLogo, VercelLogo } from '@/components/Logos';
+import { EMAIL, projects as projectItems, socials, work } from '@/content';
 
-const workItems = [
-  {
-    title: 'vercel',
-    right: '2027',
-    href: 'https://vercel.com',
-    logo: <VercelLogo className="h-3 w-auto" />,
-    logoColor: 'var(--logo-vercel)',
-  },
-  {
-    title: 'phoebe',
-    right: '2026',
-    href: 'https://www.phoebe.work',
-    logo: <PhoebeLogo className="size-[13px]" />,
-    logoColor: 'var(--logo-phoebe)',
-  },
-  {
-    title: 'unto labs',
-    right: '2026',
-    href: 'https://www.untolabs.com',
-    logo: <ThruLogo className="h-[15px] w-auto" />,
-    logoColor: 'var(--logo-thru)',
-  },
-  {
-    title: 'shopify',
-    right: '2026',
-    href: 'https://www.shopify.com',
-    logo: <ShopifyLogo className="h-[15px] w-auto" />,
-    logoColor: 'var(--logo-shopify)',
-  },
-];
+const logos: Record<string, { logo: ReactNode; logoColor: string }> = {
+  vercel: { logo: <VercelLogo className="h-3 w-auto" />, logoColor: 'var(--logo-vercel)' },
+  phoebe: { logo: <PhoebeLogo className="size-[13px]" />, logoColor: 'var(--logo-phoebe)' },
+  'unto labs': { logo: <ThruLogo className="h-[15px] w-auto" />, logoColor: 'var(--logo-thru)' },
+  shopify: { logo: <ShopifyLogo className="h-[15px] w-auto" />, logoColor: 'var(--logo-shopify)' },
+};
 
-const projectItems = [
-  {
-    title: 'orbis engine',
-    description: "videos into walkable 4d scenes, hack the north '26 finalist",
-    right: '2026',
-    href: 'https://devpost.com/software/temp-jcyltx',
-  },
-  {
-    title: 'multi-agent sim',
-    description: "technical blog on how 20 agents stress test phoebe 24/7",
-    right: '2026',
-    href: 'https://x.com/austinjian_/status/2087977300406976682',
-  },
-  {
-    title: 'flowboard',
-    description: 'turn drawings into videos on a canvas, 250k+ views, 150+ stars',
-    right: '2025',
-    href: 'https://github.com/austinjiann/FlowBoard',
-  },
-  {
-    title: 'playcreate',
-    description: 'first venture, 5 fig revenue but only from yt and not the product 💀',
-    right: '2025',
-    href: 'https://www.youtube.com/@playcreate-yt',
-  },
-];
-
-const socials = [
-  { label: 'x', href: 'https://x.com/austinjian_' },
-  { label: 'github', href: 'https://github.com/austinjiann' },
-  { label: 'linkedin', href: 'https://linkedin.com/in/austinjian' },
-];
+const workItems = work.map((item) => ({ ...item, ...logos[item.title] }));
 
 // Bio copy, split into phrases for the word-by-word entrance.
 const bioIntro = [
@@ -108,7 +55,7 @@ const jsonLd = {
       "@id": "https://austinjian.ca/#person",
       name: "Austin Jian",
       url: "https://austinjian.ca",
-      email: "mailto:austinjian07@gmail.com",
+      email: `mailto:${EMAIL}`,
       sameAs: [
         "https://twitter.com/austinjian_",
         "https://github.com/austinjiann",

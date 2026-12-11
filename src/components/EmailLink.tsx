@@ -1,8 +1,8 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { EMAIL } from '@/content';
 
-const EMAIL = 'austinjian07@gmail.com';
 const SUBJECT = 'hey austin';
 const MAILTO = `mailto:${EMAIL}?subject=${encodeURIComponent(SUBJECT)}`;
 
