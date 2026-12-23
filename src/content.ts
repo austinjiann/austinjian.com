@@ -10,7 +10,6 @@ export const work: WorkItem[] = [
   { title: 'vercel', right: '2027', href: 'https://vercel.com' },
   { title: 'phoebe', right: '2026', href: 'https://www.phoebe.work' },
   { title: 'unto labs', right: '2026', href: 'https://www.untolabs.com' },
-  { title: 'shopify', right: '2026', href: 'https://www.shopify.com' },
 ];
 
 export const projects: ProjectItem[] = [

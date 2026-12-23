@@ -6,14 +6,13 @@ import { Reveal, words } from '@/components/Reveal';
 import { EmailLink } from '@/components/EmailLink';
 import { ThemeToggle } from '@/components/ThemeToggle';
 import type { ReactNode } from 'react';
-import { PhoebeLogo, ShopifyLogo, ThruLogo, VercelLogo } from '@/components/Logos';
+import { PhoebeLogo, ThruLogo, VercelLogo } from '@/components/Logos';
 import { EMAIL, projects as projectItems, socials, work } from '@/content';
 
 const logos: Record<string, { logo: ReactNode; logoColor: string }> = {
   vercel: { logo: <VercelLogo className="h-3 w-auto" />, logoColor: 'var(--logo-vercel)' },
   phoebe: { logo: <PhoebeLogo className="size-[13px]" />, logoColor: 'var(--logo-phoebe)' },
   'unto labs': { logo: <ThruLogo className="h-[15px] w-auto" />, logoColor: 'var(--logo-thru)' },
-  shopify: { logo: <ShopifyLogo className="h-[15px] w-auto" />, logoColor: 'var(--logo-shopify)' },
 };
 
 const workItems = work.map((item) => ({ ...item, ...logos[item.title] }));

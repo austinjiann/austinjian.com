@@ -9,7 +9,6 @@ const companyNames: Record<string, string> = {
   vercel: 'Vercel',
   phoebe: 'Phoebe',
   'unto labs': 'Unto Labs',
-  shopify: 'Shopify',
 };
 
 const socialNames: Record<string, string> = {
