@@ -104,8 +104,8 @@ export const blocks: Block[] = [
   },
   { type: 'p', text: 'The culture was also very good and the average employee age was young. People were passionate about their work and it was easy to become buddy buddy with people because people were chill and fun to make jokes with. I remember it being bittersweet in August when all the interns left. The office noise levels probably decreased a lot afterwards.' },
   {
-    type: 'tweet',
-    url: 'https://x.com/casperdongg/status/2118842214478397913',
+    type: 'img',
+    href: 'https://x.com/casperdongg/status/2118842214478397913',
     src: pullUpBar,
     alt: 'post by casper dong: “15$ amazon pull-up bar is elite office morale”, with austin’s score of 18½ circled on the door frame',
   },

@@ -8,6 +8,12 @@ import { blocks } from './content';
 
 const post = writing.find((w) => w.href === '/writing/2026')!;
 const description = '2026 was a year of many firsts, trying new things, and learning a lot about myself.';
+const thumbnail = {
+  url: '/writing/2026.jpg',
+  width: 1200,
+  height: 630,
+  alt: 'the new york skyline at night with 2026 drawn over it in red',
+};
 
 export const metadata: Metadata = {
   title: post.title,
@@ -20,14 +26,14 @@ export const metadata: Metadata = {
     siteName: 'Austin Jian',
     type: 'article',
     publishedTime: post.date,
-    images: ['/preview.png'],
+    images: [thumbnail],
   },
   twitter: {
     card: 'summary_large_image',
     title: post.title,
     description,
     creator: '@austinjian_',
-    images: ['/preview.png'],
+    images: [thumbnail],
   },
 };
 
