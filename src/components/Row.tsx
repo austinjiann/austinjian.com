@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import React from 'react';
 
 interface RowProps {
@@ -26,14 +27,13 @@ export const Row = ({ title, description, right, href, logo, logoColor, delay = 
     {/* Description sits beside the title; if it doesn't fit, it wraps under it. */}
     <div className="flex min-w-0 flex-1 flex-wrap items-baseline gap-x-2.5 gap-y-0.5">
       {href ? (
-        <a
+        <Link
           href={href}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="shrink-0 font-medium text-[var(--text-primary)] outline-none after:absolute after:inset-0 after:content-['']"
+          {...(href.startsWith('/') ? {} : { target: '_blank', rel: 'noopener noreferrer' })}
+          className="max-w-full shrink-0 font-medium text-[var(--text-primary)] outline-none after:absolute after:inset-0 after:content-['']"
         >
           {title}
-        </a>
+        </Link>
       ) : (
         <span className="shrink-0 font-medium text-[var(--text-primary)]">{title}</span>
       )}

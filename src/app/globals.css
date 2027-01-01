@@ -11,6 +11,7 @@
   --foreground: #8c8c8c;
   --text-primary: #d4d4d4;
   --text-secondary: #8c8c8c;
+  --text-prose: #a8a8a8;
   --text-muted: #636363;
   --text-faint: #4d4d4d;
   --text-date: #565656;
@@ -39,6 +40,7 @@
   --foreground: #6e6e6e;
   --text-primary: #1c1c1c;
   --text-secondary: #6e6e6e;
+  --text-prose: #4f4f4f;
   --text-muted: #9b9b9b;
   --text-faint: #b4b4b4;
   --text-date: #a6a6a6;
@@ -168,6 +170,138 @@ body {
   filter: none;
 }
 
+/* Long-form posts. */
+.article {
+  color: var(--text-prose);
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.article > * + * {
+  margin-top: 1.1em;
+}
+
+.article h2,
+.article h3 {
+  color: var(--text-primary);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+  scroll-margin-top: 96px;
+}
+
+.article h2 {
+  font-size: 22px;
+}
+
+.article h3 {
+  font-size: 18px;
+}
+
+.article > * + :is(h2, h3) {
+  margin-top: 40px;
+}
+
+.article :is(h2, h3) + * {
+  margin-top: 12px;
+}
+
+.article ol {
+  list-style: decimal;
+  padding-left: 1.5em;
+}
+
+.article li + li {
+  margin-top: 0.35em;
+}
+
+.article li::marker {
+  color: var(--text-muted);
+}
+
+.article hr {
+  border-color: var(--border-subtle);
+  margin-top: 40px;
+}
+
+.article > .article-media {
+  margin-block: 28px;
+}
+
+/* X's embed has no dark color-scheme, so the browser would back it with white. */
+.tweet {
+  position: relative;
+  color-scheme: light;
+}
+
+.tweet .twitter-tweet {
+  margin-block: 0 !important;
+}
+
+.tweet-pending {
+  position: absolute;
+  inset: 0 0 auto;
+  visibility: hidden;
+}
+
+/* Outline rail: ticks fade out as the list opens over them. */
+.toc-rail,
+.toc-panel {
+  transition:
+    opacity 200ms var(--ease-out),
+    transform 300ms var(--ease-out),
+    visibility 200ms;
+}
+
+.toc-panel {
+  opacity: 0;
+  transform: translateX(8px);
+  visibility: hidden;
+}
+
+.toc[data-open="true"] .toc-panel {
+  opacity: 1;
+  transform: none;
+  visibility: visible;
+}
+
+.toc[data-open="true"] .toc-rail {
+  opacity: 0;
+}
+
+.toc-tick {
+  width: 10px;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--text-faint);
+  transition: background-color 200ms var(--ease-out), box-shadow 200ms var(--ease-out);
+}
+
+.toc-tick[data-level="2"] {
+  width: 14px;
+}
+
+.toc-tick[data-active="true"] {
+  background: var(--text-primary);
+  box-shadow: 0 0 4px color-mix(in srgb, var(--text-primary) 45%, transparent);
+}
+
+.toc-link {
+  color: var(--text-secondary);
+  transition: background-color 150ms var(--ease-out), color 150ms var(--ease-out);
+}
+
+.toc-link:hover,
+.toc-link:focus-visible {
+  background: var(--surface-hover);
+  color: var(--text-primary);
+}
+
+.toc-link[aria-current] {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
 /* Entrance: words and rows blur into focus, staggered (after tcosta.com). */
 @keyframes reveal {
   from {
@@ -191,6 +325,10 @@ body {
     transition: opacity 150ms linear;
     transform: none;
     filter: none;
+  }
+
+  .toc-panel {
+    transform: none;
   }
 }
 

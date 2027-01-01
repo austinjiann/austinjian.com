@@ -7,7 +7,7 @@ import { EmailLink } from '@/components/EmailLink';
 import { ThemeToggle } from '@/components/ThemeToggle';
 import type { ReactNode } from 'react';
 import { PhoebeLogo, ThruLogo, VercelLogo } from '@/components/Logos';
-import { EMAIL, projects as projectItems, socials, work } from '@/content';
+import { EMAIL, projects as projectItems, socials, work, writing } from '@/content';
 
 const logos: Record<string, { logo: ReactNode; logoColor: string }> = {
   vercel: { logo: <VercelLogo className="h-3 w-auto" />, logoColor: 'var(--logo-vercel)' },
@@ -99,7 +99,8 @@ const jsonLd = {
 
 export default function Home() {
   const rowDelay = (i: number) => ROW_START + i * ROW_STEP;
-  const rowCount = workItems.length + projectItems.length;
+  const writingStart = workItems.length + projectItems.length;
+  const rowCount = writingStart + writing.length;
   const sectionLabel = 'reveal reveal-soft text-sm text-[var(--text-faint)]';
 
   return (
@@ -144,6 +145,17 @@ export default function Home() {
           <div className="group/list mt-2 flex flex-col">
             {projectItems.map((item, i) => (
               <Row key={item.title} {...item} delay={rowDelay(workItems.length + i)} />
+            ))}
+          </div>
+        </section>
+
+        <section className="mt-8">
+          <h2 className={sectionLabel} style={{ animationDelay: `${rowDelay(writingStart) - 50}ms` }}>
+            writing
+          </h2>
+          <div className="group/list mt-2 flex flex-col">
+            {writing.map(({ title, right, href }, i) => (
+              <Row key={title} title={title} right={right} href={href} delay={rowDelay(writingStart + i)} />
             ))}
           </div>
         </section>

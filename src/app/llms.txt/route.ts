@@ -1,4 +1,4 @@
-import { EMAIL, SITE_URL, projects, socials, work } from '@/content';
+import { EMAIL, SITE_URL, projects, socials, work, writing } from '@/content';
 
 // /llms.txt (https://llmstxt.org): a plain-markdown summary of the site for
 // AI assistants and answer engines. Not linked from the UI; crawlers find it
@@ -35,6 +35,10 @@ ${work.map((w) => `- [${companyNames[w.title] ?? w.title}](${w.href}): ${w.right
 ## Projects
 
 ${projects.map((p) => `- [${p.title}](${p.href}): ${p.description} (${p.right})`).join('\n')}
+
+## Writing
+
+${writing.map((w) => `- [${w.title}](${SITE_URL}${w.href}) (${w.right})`).join('\n')}
 
 ## Contact
 
