@@ -39,6 +39,15 @@ export const projects: ProjectItem[] = [
   },
 ];
 
+export const writing: (WorkItem & { date: string })[] = [
+  {
+    title: '2026: a year of breadth and many firsts',
+    right: '2026',
+    href: '/writing/2026',
+    date: '2026-12-31',
+  },
+];
+
 export const socials = [
   { label: 'x', href: 'https://x.com/austinjian_' },
   { label: 'github', href: 'https://github.com/austinjiann' },
