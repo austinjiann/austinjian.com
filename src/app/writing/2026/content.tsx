@@ -92,7 +92,7 @@ export const blocks: Block[] = [
   { type: 'p', text: 'I’ve realized how accustomed I’ve become to moving around every few months and how my entire life can pretty much be shoved into a backpack, a checked bag, and a carry-on. I often catch myself wondering where I’ll eventually settle down and when I’ll finally get to call a place home. For now though, I think there are still a lot of things I want to try and places I want to experience, and I’d like to think 2026 was just the start.' },
   { type: 'hr' },
   { type: 'h3', text: 'An internship at Phoebe' },
-  { type: 'p', text: 'Phoebe was my first official coop term. It was a really fun summer, and I learned a LOT. I was one of 6 interns (5 + 1 honorary intern) during this term. To be brutally honest, I don’t think I created a lot of shareholder value this term compared to many others.' },
+  { type: 'p', text: 'Phoebe was my first official coop term. It was a really fun summer, and I learned a LOT. I was one of 6 interns (5 + 1 honorary intern) during this term.' },
   { type: 'p', text: 'I had the privilege of having lots of ownership but that also came with the privilege of breaking prod, deployments, and getting tagged by CX. It was definitely something I am grateful to experience because it made me learn a lot.' },
   { type: 'p', text: 'We were also greatly encouraged to talk about what we worked on! We had demos in our end of week review every Friday, and we were also encouraged to write blogs. I wrote my first article during the summer and it’s my first writing piece before this one.' },
   {
@@ -135,7 +135,12 @@ export const blocks: Block[] = [
   { type: 'img', src: vercelDm, alt: 'dm from guillermo rauch: “excited to work with you”, answered with “thank you for this opportunity”' },
   { type: 'h3', text: 'Life outside work' },
   { type: 'p', text: 'This term I also made an effort to do things outside of work more. I started to cook, I went out with friends more, played badminton again, and built stronger relationships. It kept me more sane and I was overall a lot happier this term.' },
-  { type: 'img', src: cooking, alt: 'trimming a large cut of beef on a cutting board in the kitchen' },
+  {
+    type: 'img',
+    src: cooking,
+    alt: 'trimming a large cut of beef on a cutting board in the kitchen',
+    caption: 'ordering a giant steak block from costco and cutting it into 20 steaks',
+  },
   { type: 'hr' },
   { type: 'h2', text: '2027 outlooks' },
   { type: 'p', text: 'There’s less than an hour before January 1st, so that’s why the end is a bit chopped and shorter than the beginning.' },

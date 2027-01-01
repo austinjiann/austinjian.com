@@ -7,7 +7,7 @@ export type Block =
   | { type: 'p'; text: ReactNode }
   | { type: 'h2' | 'h3'; text: string }
   | { type: 'ol'; items: ReactNode[] }
-  | { type: 'img'; src: StaticImageData; alt: string; href?: string }
+  | { type: 'img'; src: StaticImageData; alt: string; href?: string; caption?: string }
   // The screenshot stands in until the embed loads, or if it can't.
   | { type: 'tweet'; url: string; src: StaticImageData; alt: string }
   | { type: 'hr' };
@@ -73,7 +73,7 @@ function ArticleBlock({ block }: { block: Block }) {
       );
     case 'img':
       return (
-        <div className="article-media">
+        <figure className="article-media">
           {block.href ? (
             <a href={block.href} target="_blank" rel="noopener noreferrer" className="block">
               <Figure src={block.src} alt={block.alt} />
@@ -81,7 +81,12 @@ function ArticleBlock({ block }: { block: Block }) {
           ) : (
             <Figure src={block.src} alt={block.alt} />
           )}
-        </div>
+          {block.caption && (
+            <figcaption className="mt-3 text-center text-sm text-balance text-[var(--text-secondary)]">
+              {block.caption}
+            </figcaption>
+          )}
+        </figure>
       );
     case 'tweet':
       return (
