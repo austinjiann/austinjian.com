@@ -149,4 +149,5 @@ export const blocks: Block[] = [
   { type: 'p', text: 'I think that’s what I want 2027 to be about. I want to go deep into something and actually get good at something.' },
   { type: 'p', text: 'I also want to make something cool and really see it through. Some of my greatest sources of pride and joy during COVID were the Valorant clip dumps I posted on TikTok and the Minecraft Bedwars block clutch montages I uploaded to YouTube.' },
   { type: 'p', text: 'When it comes to tech, I’ve tried making a few apps here and there, running faceless social media accounts and looking into other things of this nature, but I’ve never really committed or trenched hard enough to see any results.' },
+  { type: 'p', text: 'Thank you to everyone who made 2026 beautiful :). Onwards!' },
 ];
