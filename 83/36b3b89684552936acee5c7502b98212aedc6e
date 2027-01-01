@@ -1,0 +1,23 @@
+src/app/writing/2026/content.tsx
+  s_7f23efb0d004e9::t_f4c89447e461ed 95
+  s_7f23efb0d004e9::t_ba8d7e52aa988d 138-143
+src/components/Article.tsx
+  s_7f23efb0d004e9::t_66c5b07ea30362 85
+  s_7f23efb0d004e9::t_ba8d7e52aa988d 10,76,84,86-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8336b3b89684552936acee5c7502b98212aedc6e",
+  "prompts": {},
+  "sessions": {
+    "s_7f23efb0d004e9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "56904789-749e-4f11-8507-0186742aa02b",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Austin Jian <austin.jian07@gmail.com>"
+    }
+  }
+}
